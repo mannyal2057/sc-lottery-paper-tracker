@@ -1,0 +1,12 @@
+{
+  "date": "2026-11-27",
+  "draw_type": "Day",
+  "number": "846",
+  "scored_utc": "2026-11-28T19:08:44.798793+00:00",
+  "official_snapshot": "sources/7d1e0d5af3d897bb0ec8_official.html",
+  "official_snapshot_sha256": "0780fbcec60033bf9433ece79c4cfa80b43eb167f140da8d74cc01e67ebf6fdf",
+  "forecast_sha256": "5a29415ace74e77c48491daed504f98fb08dadba5e88315ae304feca69550877",
+  "model_hit": false,
+  "random_hit": false,
+  "model_log_loss": 6.721094944440103
+}

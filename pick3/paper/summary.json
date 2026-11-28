@@ -1,28 +1,28 @@
 {
-  "updated_utc": "2026-11-27T03:18:06.511904+00:00",
+  "updated_utc": "2026-11-28T19:08:55.941616+00:00",
   "totals": {
     "Day": {
-      "scored": 50,
+      "scored": 51,
       "model_hits": 0,
       "random_hits": 1,
-      "model_paper_net_usd": -500,
-      "random_paper_net_usd": 0
+      "model_paper_net_usd": -510,
+      "random_paper_net_usd": -10
     },
     "Night": {
-      "scored": 61,
+      "scored": 62,
       "model_hits": 1,
       "random_hits": 0,
-      "model_paper_net_usd": -110,
-      "random_paper_net_usd": -610
+      "model_paper_net_usd": -120,
+      "random_paper_net_usd": -620
     }
   },
   "anomaly": {
-    "night_draws": 61,
+    "night_draws": 62,
     "tens_zero": 9,
     "tens_seven": 4
   },
   "endpoint_tests": {},
-  "registered": 113,
+  "registered": 115,
   "pending": 2,
   "complete": false,
   "overdue_unverified": [],
