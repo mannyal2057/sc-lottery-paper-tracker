@@ -1,7 +1,14 @@
 {
   "status": "REVIEWED",
-  "report_file": "2026-10-15_to_2026-10-21_20261022T154104367862Z.json",
-  "start": "2026-10-15",
-  "end": "2026-10-21",
-  "issues": []
+  "report_file": "2026-11-26_to_2026-12-02_20261203T135946943141Z.json",
+  "start": "2026-11-26",
+  "end": "2026-12-02",
+  "issues": [
+    "2026-12-01 Day: result pending/unverified",
+    "2026-12-01 Night: result pending/unverified",
+    "2026-11-28 Day: no eligible pre-draw prediction; not backfilled",
+    "2026-11-30 Night: no eligible pre-draw prediction; not backfilled",
+    "2026-12-02 Day: no eligible pre-draw prediction; not backfilled",
+    "2026-12-02 Night: no eligible pre-draw prediction; not backfilled"
+  ]
 }

@@ -1,0 +1,212 @@
+{
+  "start": "2026-11-26",
+  "end": "2026-12-02",
+  "reviewed_utc": "2026-12-03T13:59:46.943131+00:00",
+  "version": "TOP3-V1",
+  "totals": {
+    "Day": {
+      "verified": 3,
+      "model_top3_hits": 0,
+      "random_top3_hits": 0,
+      "box_hits": 0,
+      "model_paper_net_usd": -9,
+      "random_paper_net_usd": -9
+    },
+    "Night": {
+      "verified": 4,
+      "model_top3_hits": 0,
+      "random_top3_hits": 0,
+      "box_hits": 0,
+      "model_paper_net_usd": -12,
+      "random_paper_net_usd": -12
+    }
+  },
+  "rows": [
+    {
+      "date": "2026-11-26",
+      "draw_type": "Day",
+      "picks": [
+        "871",
+        "841",
+        "271"
+      ],
+      "random_picks": [
+        "353",
+        "955",
+        "332"
+      ],
+      "status": "verified",
+      "actual": "498",
+      "straight_hit": false,
+      "random_hit": false,
+      "box_hit": false,
+      "best_position_matches": 0,
+      "best_digit_overlap": 2
+    },
+    {
+      "date": "2026-11-26",
+      "draw_type": "Night",
+      "picks": [
+        "608",
+        "698",
+        "618"
+      ],
+      "random_picks": [
+        "735",
+        "819",
+        "157"
+      ],
+      "status": "verified",
+      "actual": "138",
+      "straight_hit": false,
+      "random_hit": false,
+      "box_hit": false,
+      "best_position_matches": 1,
+      "best_digit_overlap": 2
+    },
+    {
+      "date": "2026-11-27",
+      "draw_type": "Day",
+      "picks": [
+        "841",
+        "241",
+        "871"
+      ],
+      "random_picks": [
+        "229",
+        "623",
+        "613"
+      ],
+      "status": "verified",
+      "actual": "846",
+      "straight_hit": false,
+      "random_hit": false,
+      "box_hit": false,
+      "best_position_matches": 2,
+      "best_digit_overlap": 2
+    },
+    {
+      "date": "2026-11-27",
+      "draw_type": "Night",
+      "picks": [
+        "608",
+        "698",
+        "638"
+      ],
+      "random_picks": [
+        "473",
+        "016",
+        "385"
+      ],
+      "status": "verified",
+      "actual": "092",
+      "straight_hit": false,
+      "random_hit": false,
+      "box_hit": false,
+      "best_position_matches": 1,
+      "best_digit_overlap": 1
+    },
+    {
+      "date": "2026-11-28",
+      "draw_type": "Night",
+      "picks": [
+        "698",
+        "608",
+        "692"
+      ],
+      "random_picks": [
+        "021",
+        "146",
+        "760"
+      ],
+      "status": "verified",
+      "actual": "542",
+      "straight_hit": false,
+      "random_hit": false,
+      "box_hit": false,
+      "best_position_matches": 1,
+      "best_digit_overlap": 1
+    },
+    {
+      "date": "2026-11-29",
+      "draw_type": "Night",
+      "picks": [
+        "698",
+        "692",
+        "602"
+      ],
+      "random_picks": [
+        "722",
+        "477",
+        "432"
+      ],
+      "status": "verified",
+      "actual": "794",
+      "straight_hit": false,
+      "random_hit": false,
+      "box_hit": false,
+      "best_position_matches": 1,
+      "best_digit_overlap": 1
+    },
+    {
+      "date": "2026-11-30",
+      "draw_type": "Day",
+      "picks": [
+        "841",
+        "849",
+        "871"
+      ],
+      "random_picks": [
+        "499",
+        "779",
+        "922"
+      ],
+      "status": "verified",
+      "actual": "659",
+      "straight_hit": false,
+      "random_hit": false,
+      "box_hit": false,
+      "best_position_matches": 1,
+      "best_digit_overlap": 1
+    },
+    {
+      "date": "2026-12-01",
+      "draw_type": "Day",
+      "picks": [
+        "849",
+        "841",
+        "879"
+      ],
+      "random_picks": [
+        "403",
+        "300",
+        "253"
+      ],
+      "status": "pending"
+    },
+    {
+      "date": "2026-12-01",
+      "draw_type": "Night",
+      "picks": [
+        "692",
+        "690",
+        "698"
+      ],
+      "random_picks": [
+        "349",
+        "880",
+        "057"
+      ],
+      "status": "pending"
+    }
+  ],
+  "issues": [
+    "2026-12-01 Day: result pending/unverified",
+    "2026-12-01 Night: result pending/unverified",
+    "2026-11-28 Day: no eligible pre-draw prediction; not backfilled",
+    "2026-11-30 Night: no eligible pre-draw prediction; not backfilled",
+    "2026-12-02 Day: no eligible pre-draw prediction; not backfilled",
+    "2026-12-02 Night: no eligible pre-draw prediction; not backfilled"
+  ],
+  "decision": "Keep the frozen baseline. A week is too small to establish a betting edge. Any proposed adjustment must be documented as a new prospective version and compared alongside the baseline, not substituted into past records."
+}
