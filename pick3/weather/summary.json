@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-03T13:59:44.045863+00:00",
+  "updated_utc": "2026-12-04T08:42:16.984146+00:00",
   "issues": [],
   "rows": [
     {
@@ -3235,12 +3235,12 @@
         "relative_humidity_2m": 63.0,
         "surface_pressure": 1013.2
       },
-      "actual": null,
-      "weather_hit": null,
-      "calendar_hit": null,
-      "baseline_hit": null,
-      "weather_log_loss": null,
-      "calendar_log_loss": null
+      "actual": "012",
+      "weather_hit": false,
+      "calendar_hit": false,
+      "baseline_hit": false,
+      "weather_log_loss": 6.670985477424439,
+      "calendar_log_loss": 6.668886312032427
     },
     {
       "date": "2026-12-01",
@@ -3264,6 +3264,66 @@
         "temperature_2m": 11.3,
         "relative_humidity_2m": 67.0,
         "surface_pressure": 1011.6
+      },
+      "actual": "711",
+      "weather_hit": false,
+      "calendar_hit": false,
+      "baseline_hit": false,
+      "weather_log_loss": 7.060292424417972,
+      "calendar_log_loss": 7.036305051746363
+    },
+    {
+      "date": "2026-12-04",
+      "draw_type": "Day",
+      "weather_picks": [
+        "401",
+        "431",
+        "001"
+      ],
+      "calendar_picks": [
+        "806",
+        "896",
+        "804"
+      ],
+      "baseline_picks": [
+        "879",
+        "889",
+        "979"
+      ],
+      "outdoor_forecast": {
+        "temperature_2m": 19.4,
+        "relative_humidity_2m": 77.0,
+        "surface_pressure": 1013.5
+      },
+      "actual": null,
+      "weather_hit": null,
+      "calendar_hit": null,
+      "baseline_hit": null,
+      "weather_log_loss": null,
+      "calendar_log_loss": null
+    },
+    {
+      "date": "2026-12-04",
+      "draw_type": "Night",
+      "weather_picks": [
+        "809",
+        "609",
+        "869"
+      ],
+      "calendar_picks": [
+        "062",
+        "002",
+        "462"
+      ],
+      "baseline_picks": [
+        "602",
+        "692",
+        "698"
+      ],
+      "outdoor_forecast": {
+        "temperature_2m": 20.6,
+        "relative_humidity_2m": 71.0,
+        "surface_pressure": 1010.9
       },
       "actual": null,
       "weather_hit": null,
