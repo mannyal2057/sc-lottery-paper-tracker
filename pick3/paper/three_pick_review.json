@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-04T08:42:14.318992+00:00",
+  "updated_utc": "2026-12-04T19:55:18.327759+00:00",
   "version": "TOP3-V1",
   "rows": [
     {
@@ -2731,12 +2731,12 @@
       ],
       "original_registered_utc": "2026-12-04T08:41:57.735104+00:00",
       "selection_rule_registered_utc": "2026-09-10T12:40:31.494603+00:00",
-      "result": null,
-      "straight_hit": null,
-      "random_straight_hit": null,
-      "box_hit": null,
-      "best_position_matches": null,
-      "best_digit_overlap": null,
+      "result": "888",
+      "straight_hit": false,
+      "random_straight_hit": false,
+      "box_hit": false,
+      "best_position_matches": 2,
+      "best_digit_overlap": 2,
       "review_on": "2026-12-05"
     },
     {
@@ -2761,6 +2761,29 @@
       "best_position_matches": null,
       "best_digit_overlap": null,
       "review_on": "2026-12-05"
+    },
+    {
+      "date": "2026-12-05",
+      "draw_type": "Day",
+      "picks": [
+        "889",
+        "879",
+        "989"
+      ],
+      "random_picks": [
+        "486",
+        "211",
+        "299"
+      ],
+      "original_registered_utc": "2026-12-04T19:55:09.986660+00:00",
+      "selection_rule_registered_utc": "2026-09-10T12:40:31.494603+00:00",
+      "result": null,
+      "straight_hit": null,
+      "random_straight_hit": null,
+      "box_hit": null,
+      "best_position_matches": null,
+      "best_digit_overlap": null,
+      "review_on": "2026-12-06"
     }
   ],
   "note": "Three distinct straights have fair hit probability 3/1000 per draw. No ticket purchases. One miss is not evidence that a new model will be better."
