@@ -1,0 +1,9 @@
+{
+  "actual": "966",
+  "forecast_sha256": "336f3eeb0fcdaff9bec58b26609ddead7c30a8229501b01191f1e10ebed0ec9b",
+  "verified_result_sha256": "25d7b10ca601fadfbb7caf34fedcac516c50839789d0863b02aa3a200e2a469f",
+  "gross_usd": 0,
+  "net_usd": -3,
+  "random_gross_usd": 0,
+  "random_net_usd": -3
+}
