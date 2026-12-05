@@ -1,12 +1,12 @@
 {
-  "updated_utc": "2026-12-05T02:41:18.306126+00:00",
+  "updated_utc": "2026-12-05T19:31:18.447041+00:00",
   "totals": {
     "Day": {
-      "scored": 54,
+      "scored": 55,
       "model_hits": 0,
       "random_hits": 1,
-      "model_paper_net_usd": -540,
-      "random_paper_net_usd": -40
+      "model_paper_net_usd": -550,
+      "random_paper_net_usd": -50
     },
     "Night": {
       "scored": 66,
@@ -22,7 +22,7 @@
     "tens_seven": 4
   },
   "endpoint_tests": {},
-  "registered": 122,
+  "registered": 123,
   "pending": 2,
   "complete": false,
   "overdue_unverified": [],
