@@ -1,21 +1,21 @@
 {
   "version": "CDM-CHALLENGER-V1",
   "status": "LOCKED_PROSPECTIVE",
-  "updated_utc": "2026-12-08T22:46:32.531785+00:00",
+  "updated_utc": "2026-12-10T01:46:28.322516+00:00",
   "protocol_sha256": "ba16b456758e32c2fb4dbc6d19e767f0d559b18bc01c999ec219fa38c421e087",
   "totals": {
-    "scored_draws": 95,
+    "scored_draws": 97,
     "straight_hits": 0,
     "random_straight_hits": 0,
     "box_hits": 2,
     "random_box_hits": 1,
-    "straight_net_usd": -285,
-    "random_straight_net_usd": -285,
-    "box_net_usd": -125,
-    "random_box_net_usd": -205,
-    "mean_model_log_loss": 6.912806761785258,
-    "mean_uniform_log_loss": 6.907755278982135,
-    "mean_baseline_log_loss": 6.907023529149652
+    "straight_net_usd": -291,
+    "random_straight_net_usd": -291,
+    "box_net_usd": -131,
+    "random_box_net_usd": -211,
+    "mean_model_log_loss": 6.913296591706324,
+    "mean_uniform_log_loss": 6.907755278982137,
+    "mean_baseline_log_loss": 6.907346710565914
   },
   "checkpoint": {
     "descriptive_draws": 100,
@@ -5181,7 +5181,30 @@
           "gross_prize_usd": 80
         }
       ],
-      "result": null
+      "result": {
+        "date": "2026-12-08",
+        "draw_type": "Day",
+        "actual": "376",
+        "scored_utc": "2026-12-10T01:46:28.271835+00:00",
+        "forecast_sha256": "ef5a507d74e383a1f6c2d3ae5d9f8aedaa61bf8bd02a1837e24597ec2115d2be",
+        "verified_baseline_result_sha256": "a2eb3297019bc171c0b1d81fc4f4eeca3546ea0650656706f6a4377b380fddb4",
+        "straight_hit": false,
+        "random_straight_hit": false,
+        "box_hit": false,
+        "random_box_hit": false,
+        "model_log_loss": 6.959722377939215,
+        "uniform_log_loss": 6.907755278982137,
+        "baseline_log_loss": 6.919996501474489,
+        "straight_gross_usd": 0,
+        "straight_net_usd": -3,
+        "random_straight_net_usd": -3,
+        "box_gross_usd": 0,
+        "box_net_usd": -3,
+        "random_box_gross_usd": 0,
+        "random_box_net_usd": -3,
+        "best_position_matches": 0,
+        "best_digit_overlap": 0
+      }
     },
     {
       "date": "2026-12-08",
@@ -5209,6 +5232,91 @@
           "digits": "239",
           "ways": 6,
           "probability": 0.0063157087076326675,
+          "gross_prize_usd": 80
+        }
+      ],
+      "result": {
+        "date": "2026-12-08",
+        "draw_type": "Night",
+        "actual": "028",
+        "scored_utc": "2026-12-10T01:46:28.279804+00:00",
+        "forecast_sha256": "41b9746726155b5fe8c7d8b70badf744f751b86360b97842a88c460a661418b8",
+        "verified_baseline_result_sha256": "dac1f4c4dcabdd3afd886acc493f8b6e005d0a550e19ee3437b7a73dddac8597",
+        "straight_hit": false,
+        "random_straight_hit": false,
+        "box_hit": false,
+        "random_box_hit": false,
+        "model_log_loss": 6.913404647974607,
+        "uniform_log_loss": 6.907755278982137,
+        "baseline_log_loss": 6.925399154202194,
+        "straight_gross_usd": 0,
+        "straight_net_usd": -3,
+        "random_straight_net_usd": -3,
+        "box_gross_usd": 0,
+        "box_net_usd": -3,
+        "random_box_gross_usd": 0,
+        "random_box_net_usd": -3,
+        "best_position_matches": 0,
+        "best_digit_overlap": 1
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "draw_type": "Day",
+      "registered_utc": "2026-12-10T01:46:28.166503+00:00",
+      "straight_picks": [
+        "204",
+        "294",
+        "104"
+      ],
+      "box_picks": [
+        {
+          "digits": "129",
+          "ways": 6,
+          "probability": 0.006336097148362051,
+          "gross_prize_usd": 80
+        },
+        {
+          "digits": "012",
+          "ways": 6,
+          "probability": 0.006302737436543056,
+          "gross_prize_usd": 80
+        },
+        {
+          "digits": "029",
+          "ways": 6,
+          "probability": 0.006302415133398488,
+          "gross_prize_usd": 80
+        }
+      ],
+      "result": null
+    },
+    {
+      "date": "2026-12-10",
+      "draw_type": "Night",
+      "registered_utc": "2026-12-10T01:46:28.229405+00:00",
+      "straight_picks": [
+        "403",
+        "405",
+        "433"
+      ],
+      "box_picks": [
+        {
+          "digits": "349",
+          "ways": 6,
+          "probability": 0.006353421157026196,
+          "gross_prize_usd": 80
+        },
+        {
+          "digits": "039",
+          "ways": 6,
+          "probability": 0.006321179550783852,
+          "gross_prize_usd": 80
+        },
+        {
+          "digits": "239",
+          "ways": 6,
+          "probability": 0.006320501156389436,
           "gross_prize_usd": 80
         }
       ],

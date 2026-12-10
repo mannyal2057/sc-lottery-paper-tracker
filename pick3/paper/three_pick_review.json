@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-08T22:46:27.982463+00:00",
+  "updated_utc": "2026-12-10T01:46:22.908323+00:00",
   "version": "TOP3-V1",
   "rows": [
     {
@@ -2869,12 +2869,12 @@
       ],
       "original_registered_utc": "2026-12-08T00:48:23.637825+00:00",
       "selection_rule_registered_utc": "2026-09-10T12:40:31.494603+00:00",
-      "result": null,
-      "straight_hit": null,
-      "random_straight_hit": null,
-      "box_hit": null,
-      "best_position_matches": null,
-      "best_digit_overlap": null,
+      "result": "376",
+      "straight_hit": false,
+      "random_straight_hit": false,
+      "box_hit": false,
+      "best_position_matches": 1,
+      "best_digit_overlap": 1,
       "review_on": "2026-12-09"
     },
     {
@@ -2892,13 +2892,59 @@
       ],
       "original_registered_utc": "2026-12-08T00:48:33.738311+00:00",
       "selection_rule_registered_utc": "2026-09-10T12:40:31.494603+00:00",
+      "result": "028",
+      "straight_hit": false,
+      "random_straight_hit": false,
+      "box_hit": false,
+      "best_position_matches": 0,
+      "best_digit_overlap": 1,
+      "review_on": "2026-12-09"
+    },
+    {
+      "date": "2026-12-10",
+      "draw_type": "Day",
+      "picks": [
+        "889",
+        "849",
+        "886"
+      ],
+      "random_picks": [
+        "255",
+        "304",
+        "466"
+      ],
+      "original_registered_utc": "2026-12-10T01:46:04.081121+00:00",
+      "selection_rule_registered_utc": "2026-09-10T12:40:31.494603+00:00",
       "result": null,
       "straight_hit": null,
       "random_straight_hit": null,
       "box_hit": null,
       "best_position_matches": null,
       "best_digit_overlap": null,
-      "review_on": "2026-12-09"
+      "review_on": "2026-12-11"
+    },
+    {
+      "date": "2026-12-10",
+      "draw_type": "Night",
+      "picks": [
+        "692",
+        "602",
+        "792"
+      ],
+      "random_picks": [
+        "331",
+        "118",
+        "928"
+      ],
+      "original_registered_utc": "2026-12-10T01:46:13.295508+00:00",
+      "selection_rule_registered_utc": "2026-09-10T12:40:31.494603+00:00",
+      "result": null,
+      "straight_hit": null,
+      "random_straight_hit": null,
+      "box_hit": null,
+      "best_position_matches": null,
+      "best_digit_overlap": null,
+      "review_on": "2026-12-11"
     }
   ],
   "note": "Three distinct straights have fair hit probability 3/1000 per draw. No ticket purchases. One miss is not evidence that a new model will be better."

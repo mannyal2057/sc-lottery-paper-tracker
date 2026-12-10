@@ -119,7 +119,9 @@ Paper only. Each selection costs $1 hypothetically; $3 per drawing, separately f
 | 2026-12-05 | Night | 069 (6-way), 029 (6-way), 012 (6-way) | 1.8% | 568 | -3 |
 | 2026-12-06 | Night | 069 (6-way), 089 (6-way), 269 (6-way) | 1.8% | 602 | -3 |
 | 2026-12-07 | Day | 189 (6-way), 789 (6-way), 689 (6-way) | 1.8% | 783 | -3 |
-| 2026-12-08 | Day | 789 (6-way), 689 (6-way), 189 (6-way) | 1.8% | Pending | Pending |
-| 2026-12-08 | Night | 025 (6-way), 059 (6-way), 012 (6-way) | 1.8% | Pending | Pending |
+| 2026-12-08 | Day | 789 (6-way), 689 (6-way), 189 (6-way) | 1.8% | 376 | -3 |
+| 2026-12-08 | Night | 025 (6-way), 059 (6-way), 012 (6-way) | 1.8% | 028 | -3 |
+| 2026-12-10 | Day | 789 (6-way), 689 (6-way), 189 (6-way) | 1.8% | Pending | Pending |
+| 2026-12-10 | Night | 029 (6-way), 012 (6-way), 025 (6-way) | 1.8% | Pending | Pending |
 
 Higher hit probability comes with lower prizes. Random controls have the same cost and permutation coverage. Old straight any-order observations are not retroactively Box wagers.
