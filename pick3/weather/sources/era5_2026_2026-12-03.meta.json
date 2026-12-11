@@ -1,0 +1,5 @@
+{
+  "url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.0007&longitude=-81.0348&hourly=temperature_2m%2Crelative_humidity_2m%2Csurface_pressure&timezone=America%2FNew_York&start_date=2026-01-01&end_date=2026-12-03&models=era5",
+  "retrieved_utc": "2026-12-11T04:47:48.432858+00:00",
+  "sha256": "16011b3f8b39a8fb0294e59e11c0465a55aa6d614af07ff63c98812619a326d0"
+}

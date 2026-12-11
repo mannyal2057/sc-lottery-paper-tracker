@@ -126,5 +126,7 @@ THREE-PICK SLATES — Eastern time
 2026-12-07 Day: 889, 849, 881 | Actual: 783 | Review: 2026-12-08
 2026-12-08 Day: 889, 849, 879 | Actual: 376 | Review: 2026-12-09
 2026-12-08 Night: 692, 690, 610 | Actual: 028 | Review: 2026-12-09
-2026-12-10 Day: 889, 849, 886 | Actual: pending | Review: 2026-12-11
-2026-12-10 Night: 692, 602, 792 | Actual: pending | Review: 2026-12-11
+2026-12-10 Day: 889, 849, 886 | Actual: 989 | Review: 2026-12-11
+2026-12-10 Night: 692, 602, 792 | Actual: 926 | Review: 2026-12-11
+2026-12-11 Day: 889, 989, 881 | Actual: pending | Review: 2026-12-12
+2026-12-11 Night: 092, 002, 502 | Actual: pending | Review: 2026-12-12

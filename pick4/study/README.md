@@ -114,7 +114,9 @@ Three $1 paper straights and three $1 paper Boxes per drawing. FIREBALL excluded
 | 2026-12-07 | Day | 5442, 7632, 7692 | 1367 (24-way), 0345 (24-way), 0457 (24-way) | 8409 | False | False |
 | 2026-12-08 | Day | 5442, 7692, 7632 | 1367 (24-way), 0345 (24-way), 3456 (24-way) | 8838 | False | False |
 | 2026-12-08 | Night | 3626, 3696, 8696 | 0268 (24-way), 0458 (24-way), 0568 (24-way) | 8105 | False | False |
-| 2026-12-10 | Day | 7632, 5442, 7690 | 1367 (24-way), 1378 (24-way), 1237 (24-way) | Pending | Pending | Pending |
-| 2026-12-10 | Night | 3626, 3196, 3696 | 0458 (24-way), 0258 (24-way), 0268 (24-way) | Pending | Pending | Pending |
+| 2026-12-10 | Day | 7632, 5442, 7690 | 1367 (24-way), 1378 (24-way), 1237 (24-way) | 4380 | False | False |
+| 2026-12-10 | Night | 3626, 3196, 3696 | 0458 (24-way), 0258 (24-way), 0268 (24-way) | 8394 | False | False |
+| 2026-12-11 | Day | 7690, 7692, 5442 | 1367 (24-way), 1378 (24-way), 1678 (24-way) | Pending | Pending | Pending |
+| 2026-12-11 | Night | 3626, 3696, 3196 | 0568 (24-way), 0268 (24-way), 0168 (24-way) | Pending | Pending | Pending |
 
 The model is 85% uniform and 15% fixed historical signal. Wider Box coverage is not a predictive advantage. Compare every result with the composition-matched random control.
