@@ -105,7 +105,9 @@ This separate challenger is 85% uniform and 15% historical signal. It does not r
 | 2026-12-08 | Night | 602, 608, 600 | 068 (6-way), 028 (6-way), 026 (6-way) | 028 | False | True |
 | 2026-12-10 | Day | 846, 844, 841 | 789 (6-way), 689 (6-way), 478 (6-way) | 989 | False | False |
 | 2026-12-10 | Night | 602, 512, 612 | 068 (6-way), 012 (6-way), 026 (6-way) | 926 | False | False |
-| 2026-12-11 | Day | 846, 988, 841 | 789 (6-way), 189 (6-way), 489 (6-way) | Pending | Pending | Pending |
-| 2026-12-11 | Night | 602, 608, 600 | 068 (6-way), 089 (6-way), 026 (6-way) | Pending | Pending | Pending |
+| 2026-12-11 | Day | 846, 988, 841 | 789 (6-way), 189 (6-way), 489 (6-way) | 541 | False | False |
+| 2026-12-11 | Night | 602, 608, 600 | 068 (6-way), 089 (6-way), 026 (6-way) | 665 | False | False |
+| 2026-12-12 | Day | 846, 841, 988 | 689 (6-way), 789 (6-way), 148 (6-way) | Pending | Pending | Pending |
+| 2026-12-12 | Night | 602, 608, 902 | 089 (6-way), 069 (6-way), 029 (6-way) | Pending | Pending | Pending |
 
 First descriptive checkpoint: 100 scored Challenger Box drawings. Final comparison: 200 scored draws per stream. Interim balances do not establish an advantage.
