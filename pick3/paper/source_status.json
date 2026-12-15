@@ -1,12 +1,12 @@
 {
-  "checked_utc": "2026-12-12T04:32:08.853336+00:00",
+  "checked_utc": "2026-12-15T08:56:59.500950+00:00",
   "result_source": "official SC Lottery",
   "official_source_error": null,
   "archive_sources": [
     {
       "year": 2026,
       "provider": "sc.pick-3.com",
-      "snapshot": "sources/0ec4f2b1e01e7682b221_archive_2026.html"
+      "snapshot": "sources/cc09028cf9f32b57e75b_archive_2026.html"
     }
   ],
   "awaiting_archive_confirmation": []
