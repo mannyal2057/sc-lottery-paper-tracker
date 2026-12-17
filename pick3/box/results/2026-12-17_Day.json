@@ -1,0 +1,9 @@
+{
+  "actual": "038",
+  "forecast_sha256": "90a75f3e4bd33350e644132cae9382b58f9ccd0a4764898efa170053988b16c0",
+  "verified_result_sha256": "fa95da661f159e84b3dea78e6067c8a24a657c1b25cbd97005b9706f7cb82469",
+  "gross_usd": 0,
+  "net_usd": -3,
+  "random_gross_usd": 80,
+  "random_net_usd": 77
+}

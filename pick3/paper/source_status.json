@@ -1,5 +1,5 @@
 {
-  "checked_utc": "2026-12-17T17:20:53.165914+00:00",
+  "checked_utc": "2026-12-17T21:31:05.517670+00:00",
   "result_source": "official SC Lottery",
   "official_source_error": null,
   "archive_sources": [
@@ -7,6 +7,21 @@
       "year": 2026,
       "provider": "sc.pick-3.com",
       "snapshot": "sources/884151a114228aade4a8_archive_2026.html"
+    },
+    {
+      "year": 2026,
+      "provider": "lottery.net",
+      "snapshots": [
+        "sources/1ca17d7df0a12dd2e352_lotterynet_supplement_2026_Day.html",
+        "sources/f1366e1711b256ff6b50_lotterynet_supplement_2026_Night.html"
+      ],
+      "role": "supplement missing sc.pick-3.com rows",
+      "accepted_rows": [
+        {
+          "date": "2026-12-17",
+          "draw_type": "Day"
+        }
+      ]
     }
   ],
   "awaiting_archive_confirmation": []
