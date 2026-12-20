@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-20T20:26:38.555912+00:00",
+  "updated_utc": "2026-12-20T23:53:00.882019+00:00",
   "status": "AWAITING_SOURCED_IDS",
   "verified_mappings": 0,
   "rows": [
@@ -1396,6 +1396,16 @@
     {
       "date": "2026-12-18",
       "draw_type": "Night",
+      "positions": {
+        "H": null,
+        "T": null,
+        "U": null
+      },
+      "eligible_for_future_equipment_model": false
+    },
+    {
+      "date": "2026-12-21",
+      "draw_type": "Day",
       "positions": {
         "H": null,
         "T": null,

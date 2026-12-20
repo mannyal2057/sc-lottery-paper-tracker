@@ -7140,7 +7140,15 @@
       ],
       "cost_usd": 3,
       "fair_hit_probability": 0.018,
-      "result": null
+      "result": {
+        "actual": "645",
+        "forecast_sha256": "c899808178de39d72735b9a8157ae90f38552b2a8c65af9ae338b3037f765d57",
+        "verified_result_sha256": "9927cc5b4c789fb9dfb8ec7cdf6a158611ed4f6a9f3ee724c90e0104691853db",
+        "gross_usd": 0,
+        "net_usd": -3,
+        "random_gross_usd": 0,
+        "random_net_usd": -3
+      }
     },
     {
       "version": "BOX-V1",
@@ -7181,6 +7189,61 @@
         },
         {
           "digits": "179",
+          "ways": 6,
+          "gross_prize_usd": 80
+        }
+      ],
+      "cost_usd": 3,
+      "fair_hit_probability": 0.018,
+      "result": {
+        "actual": "894",
+        "forecast_sha256": "57d8487e7476da3ce65f19e81552c8f16dad29197ea5314887b6c7eca7c3e4a6",
+        "verified_result_sha256": "fb8dc30ec4249450ca295ffba90aedf5aa730c808d715f365411f44d9704b43c",
+        "gross_usd": 0,
+        "net_usd": -3,
+        "random_gross_usd": 0,
+        "random_net_usd": -3
+      }
+    },
+    {
+      "version": "BOX-V1",
+      "date": "2026-12-21",
+      "draw_type": "Day",
+      "registered_utc": "2026-12-20T23:53:01.366638+00:00",
+      "baseline_sha256": "4e8ceccaba23e063f0c2f281da3fe70d8512dc199140fd48cce1325b1a23c7ff",
+      "picks": [
+        {
+          "digits": "489",
+          "ways": 6,
+          "model_probability": 0.006787499509513623,
+          "gross_prize_usd": 80
+        },
+        {
+          "digits": "389",
+          "ways": 6,
+          "model_probability": 0.006731801682330958,
+          "gross_prize_usd": 80
+        },
+        {
+          "digits": "789",
+          "ways": 6,
+          "model_probability": 0.0066988162286470195,
+          "gross_prize_usd": 80
+        }
+      ],
+      "random_picks": [
+        {
+          "digits": "689",
+          "ways": 6,
+          "gross_prize_usd": 80
+        },
+        {
+          "digits": "057",
+          "ways": 6,
+          "gross_prize_usd": 80
+        },
+        {
+          "digits": "146",
           "ways": 6,
           "gross_prize_usd": 80
         }
