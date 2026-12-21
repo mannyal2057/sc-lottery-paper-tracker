@@ -7250,6 +7250,108 @@
       ],
       "cost_usd": 3,
       "fair_hit_probability": 0.018,
+      "result": {
+        "actual": "628",
+        "forecast_sha256": "3ca82b4e429209711dd387c3a9fd566a69bf314dd16845559611983a10dc4ac5",
+        "verified_result_sha256": "987cd35d69aac6635f29c8ed4e278890207877a74ba7b28da16bf061e61d4ccc",
+        "gross_usd": 0,
+        "net_usd": -3,
+        "random_gross_usd": 0,
+        "random_net_usd": -3
+      }
+    },
+    {
+      "version": "BOX-V1",
+      "date": "2026-12-21",
+      "draw_type": "Night",
+      "registered_utc": "2026-12-21T20:28:31.881026+00:00",
+      "baseline_sha256": "168d036aba5ae928f96996149a7e84a3f8ed2ecb9eb140b5e2a42c6683a79c41",
+      "picks": [
+        {
+          "digits": "069",
+          "ways": 6,
+          "model_probability": 0.006402652451195517,
+          "gross_prize_usd": 80
+        },
+        {
+          "digits": "089",
+          "ways": 6,
+          "model_probability": 0.006345380454309618,
+          "gross_prize_usd": 80
+        },
+        {
+          "digits": "029",
+          "ways": 6,
+          "model_probability": 0.006332277854410611,
+          "gross_prize_usd": 80
+        }
+      ],
+      "random_picks": [
+        {
+          "digits": "247",
+          "ways": 6,
+          "gross_prize_usd": 80
+        },
+        {
+          "digits": "379",
+          "ways": 6,
+          "gross_prize_usd": 80
+        },
+        {
+          "digits": "259",
+          "ways": 6,
+          "gross_prize_usd": 80
+        }
+      ],
+      "cost_usd": 3,
+      "fair_hit_probability": 0.018,
+      "result": null
+    },
+    {
+      "version": "BOX-V1",
+      "date": "2026-12-22",
+      "draw_type": "Day",
+      "registered_utc": "2026-12-21T20:28:31.882239+00:00",
+      "baseline_sha256": "a40d5cd573eb8016a2e5c1be18e095da97b331ce76c4ec51e4f741f8102f7cb5",
+      "picks": [
+        {
+          "digits": "489",
+          "ways": 6,
+          "model_probability": 0.006852910690715437,
+          "gross_prize_usd": 80
+        },
+        {
+          "digits": "189",
+          "ways": 6,
+          "model_probability": 0.0067675571309463054,
+          "gross_prize_usd": 80
+        },
+        {
+          "digits": "689",
+          "ways": 6,
+          "model_probability": 0.006757083379762144,
+          "gross_prize_usd": 80
+        }
+      ],
+      "random_picks": [
+        {
+          "digits": "245",
+          "ways": 6,
+          "gross_prize_usd": 80
+        },
+        {
+          "digits": "678",
+          "ways": 6,
+          "gross_prize_usd": 80
+        },
+        {
+          "digits": "078",
+          "ways": 6,
+          "gross_prize_usd": 80
+        }
+      ],
+      "cost_usd": 3,
+      "fair_hit_probability": 0.018,
       "result": null
     }
   ],

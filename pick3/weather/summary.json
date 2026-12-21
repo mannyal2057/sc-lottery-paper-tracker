@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-20T23:53:00.318262+00:00",
+  "updated_utc": "2026-12-21T20:28:30.899991+00:00",
   "issues": [],
   "rows": [
     {
@@ -3954,6 +3954,66 @@
         "temperature_2m": 15.1,
         "relative_humidity_2m": 34.0,
         "surface_pressure": 1009.5
+      },
+      "actual": "628",
+      "weather_hit": false,
+      "calendar_hit": false,
+      "baseline_hit": false,
+      "weather_log_loss": 7.172593183388365,
+      "calendar_log_loss": 7.087955763172426
+    },
+    {
+      "date": "2026-12-21",
+      "draw_type": "Night",
+      "weather_picks": [
+        "402",
+        "482",
+        "492"
+      ],
+      "calendar_picks": [
+        "402",
+        "412",
+        "403"
+      ],
+      "baseline_picks": [
+        "592",
+        "598",
+        "698"
+      ],
+      "outdoor_forecast": {
+        "temperature_2m": 12.5,
+        "relative_humidity_2m": 29.0,
+        "surface_pressure": 1008.1
+      },
+      "actual": null,
+      "weather_hit": null,
+      "calendar_hit": null,
+      "baseline_hit": null,
+      "weather_log_loss": null,
+      "calendar_log_loss": null
+    },
+    {
+      "date": "2026-12-22",
+      "draw_type": "Day",
+      "weather_picks": [
+        "842",
+        "892",
+        "847"
+      ],
+      "calendar_picks": [
+        "003",
+        "007",
+        "093"
+      ],
+      "baseline_picks": [
+        "888",
+        "889",
+        "848"
+      ],
+      "outdoor_forecast": {
+        "temperature_2m": 16.6,
+        "relative_humidity_2m": 30.0,
+        "surface_pressure": 1011.1
       },
       "actual": null,
       "weather_hit": null,
