@@ -1,0 +1,46 @@
+{
+  "version": "BOX-V1",
+  "date": "2026-12-25",
+  "draw_type": "Night",
+  "registered_utc": "2026-12-25T17:57:31.216677+00:00",
+  "baseline_sha256": "3d6a501c6fc64f19cab8af212084960d5895952abde067310e41e977390a4507",
+  "picks": [
+    {
+      "digits": "069",
+      "ways": 6,
+      "model_probability": 0.0065207010747647285,
+      "gross_prize_usd": 80
+    },
+    {
+      "digits": "689",
+      "ways": 6,
+      "model_probability": 0.006356390013908296,
+      "gross_prize_usd": 80
+    },
+    {
+      "digits": "269",
+      "ways": 6,
+      "model_probability": 0.0063555523913504,
+      "gross_prize_usd": 80
+    }
+  ],
+  "random_picks": [
+    {
+      "digits": "358",
+      "ways": 6,
+      "gross_prize_usd": 80
+    },
+    {
+      "digits": "458",
+      "ways": 6,
+      "gross_prize_usd": 80
+    },
+    {
+      "digits": "136",
+      "ways": 6,
+      "gross_prize_usd": 80
+    }
+  ],
+  "cost_usd": 3,
+  "fair_hit_probability": 0.018
+}

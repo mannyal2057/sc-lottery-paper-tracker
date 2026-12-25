@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-24",
+  "draw_type": "Night",
+  "number": "657",
+  "scored_utc": "2026-12-25T17:57:04.488674+00:00",
+  "official_snapshot": "sources/f0b4bba57fe6d1ef7974_official.html",
+  "official_snapshot_sha256": "72e4e0395003959eaed6d04cfade6d9c2cb6a1b4e248c00eeca8885ab23c5d9e",
+  "forecast_sha256": "fcb0507c72e9351e83091d04f51455244f904db7b4f1bddfc54ab58aafbd3888",
+  "model_hit": false,
+  "random_hit": false,
+  "model_log_loss": 6.937238971645829
+}
