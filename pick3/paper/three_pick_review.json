@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-25T23:13:09.191334+00:00",
+  "updated_utc": "2026-12-26T16:59:35.366590+00:00",
   "version": "TOP3-V1",
   "rows": [
     {
@@ -3375,12 +3375,12 @@
       ],
       "original_registered_utc": "2026-12-25T17:57:16.160455+00:00",
       "selection_rule_registered_utc": "2026-09-10T12:40:31.494603+00:00",
-      "result": null,
-      "straight_hit": null,
-      "random_straight_hit": null,
-      "box_hit": null,
-      "best_position_matches": null,
-      "best_digit_overlap": null,
+      "result": "749",
+      "straight_hit": false,
+      "random_straight_hit": false,
+      "box_hit": false,
+      "best_position_matches": 0,
+      "best_digit_overlap": 1,
       "review_on": "2026-12-26"
     },
     {
@@ -3397,6 +3397,29 @@
         "918"
       ],
       "original_registered_utc": "2026-12-24T23:16:23.539045+00:00",
+      "selection_rule_registered_utc": "2026-09-10T12:40:31.494603+00:00",
+      "result": null,
+      "straight_hit": null,
+      "random_straight_hit": null,
+      "box_hit": null,
+      "best_position_matches": null,
+      "best_digit_overlap": null,
+      "review_on": "2026-12-27"
+    },
+    {
+      "date": "2026-12-26",
+      "draw_type": "Night",
+      "picks": [
+        "692",
+        "092",
+        "592"
+      ],
+      "random_picks": [
+        "604",
+        "678",
+        "209"
+      ],
+      "original_registered_utc": "2026-12-26T16:59:24.376623+00:00",
       "selection_rule_registered_utc": "2026-09-10T12:40:31.494603+00:00",
       "result": null,
       "straight_hit": null,
