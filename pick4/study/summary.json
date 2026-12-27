@@ -1,7 +1,7 @@
 {
   "version": "SC-PICK4-CHALLENGER-V1",
   "status": "LOCKED_PROSPECTIVE",
-  "updated_utc": "2026-12-26T21:06:17.606799+00:00",
+  "updated_utc": "2026-12-27T17:31:09.172676+00:00",
   "protocol_sha256": "03edf63ce06a8edf342f4c73391f3d0cf3e6263f178650c9ebd9c6e961d988f8",
   "totals": {
     "scored_draws": 121,
@@ -6864,6 +6864,37 @@
         "best_position_matches": 1,
         "best_digit_overlap": 2
       }
+    },
+    {
+      "date": "2026-12-27",
+      "draw_type": "Night",
+      "registered_utc": "2026-12-27T17:31:08.726381+00:00",
+      "straight_picks": [
+        "3626",
+        "3196",
+        "7458"
+      ],
+      "box_picks": [
+        {
+          "digits": "0458",
+          "ways": 24,
+          "probability": 0.002461367507714555,
+          "gross_prize_usd": 200
+        },
+        {
+          "digits": "0459",
+          "ways": 24,
+          "probability": 0.0024541078672483266,
+          "gross_prize_usd": 200
+        },
+        {
+          "digits": "4589",
+          "ways": 24,
+          "probability": 0.002453292899267342,
+          "gross_prize_usd": 200
+        }
+      ],
+      "result": null
     },
     {
       "date": "2026-12-28",
