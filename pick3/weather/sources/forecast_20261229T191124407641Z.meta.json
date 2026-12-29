@@ -1,0 +1,5 @@
+{
+  "url": "https://api.open-meteo.com/v1/forecast?latitude=34.0007&longitude=-81.0348&hourly=temperature_2m%2Crelative_humidity_2m%2Csurface_pressure&timezone=America%2FNew_York&forecast_days=3",
+  "retrieved_utc": "2026-12-29T19:11:24.660947+00:00",
+  "sha256": "eed0b598ba29188d23139b5e37c6ff10f0c0de402f0b4d3ce7a47983d0d53a2f"
+}
