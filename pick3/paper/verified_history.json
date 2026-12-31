@@ -1,27 +1,7 @@
 {
-  "checked_utc": "2026-12-29T19:10:52.378581+00:00",
+  "checked_utc": "2026-12-31T19:02:25.865404+00:00",
   "rule": "official SC Lottery; two independent sources must agree",
   "rows": [
-    {
-      "date": "2026-12-26",
-      "draw_type": "Day",
-      "number": "667"
-    },
-    {
-      "date": "2026-12-26",
-      "draw_type": "Night",
-      "number": "137"
-    },
-    {
-      "date": "2026-12-27",
-      "draw_type": "Night",
-      "number": "353"
-    },
-    {
-      "date": "2026-12-28",
-      "draw_type": "Day",
-      "number": "973"
-    },
     {
       "date": "2026-12-28",
       "draw_type": "Night",
@@ -31,6 +11,26 @@
       "date": "2026-12-29",
       "draw_type": "Day",
       "number": "912"
+    },
+    {
+      "date": "2026-12-29",
+      "draw_type": "Night",
+      "number": "443"
+    },
+    {
+      "date": "2026-12-30",
+      "draw_type": "Day",
+      "number": "788"
+    },
+    {
+      "date": "2026-12-30",
+      "draw_type": "Night",
+      "number": "454"
+    },
+    {
+      "date": "2026-12-31",
+      "draw_type": "Day",
+      "number": "942"
     }
   ]
 }

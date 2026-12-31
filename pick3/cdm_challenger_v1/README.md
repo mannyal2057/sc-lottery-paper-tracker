@@ -126,7 +126,9 @@ A research-inspired hierarchical Dirichlet-multinomial model running beside the 
 | 2026-12-26 | Night | 403, 405, 433 | 349 (6-way), 239 (6-way), 039 (6-way) | 137 | False | False |
 | 2026-12-27 | Night | 403, 405, 433 | 349 (6-way), 239 (6-way), 039 (6-way) | 353 | False | False |
 | 2026-12-28 | Day | 294, 204, 292 | 129 (6-way), 029 (6-way), 012 (6-way) | 973 | False | False |
-| 2026-12-29 | Night | 403, 405, 433 | 349 (6-way), 239 (6-way), 039 (6-way) | Pending | Pending | Pending |
-| 2026-12-30 | Day | 294, 204, 292 | 129 (6-way), 029 (6-way), 012 (6-way) | Pending | Pending | Pending |
+| 2026-12-29 | Night | 403, 405, 433 | 349 (6-way), 239 (6-way), 039 (6-way) | 443 | False | False |
+| 2026-12-30 | Day | 294, 204, 292 | 129 (6-way), 029 (6-way), 012 (6-way) | 788 | False | False |
+| 2026-12-31 | Night | 403, 405, 433 | 349 (6-way), 239 (6-way), 039 (6-way) | Pending | Pending | Pending |
+| 2027-01-01 | Day | 294, 204, 292 | 129 (6-way), 029 (6-way), 012 (6-way) | Pending | Pending | Pending |
 
 Descriptive checkpoint: 100 scored drawings. Final comparison: 200 scored draws per stream. Interim outcomes do not establish an advantage.
