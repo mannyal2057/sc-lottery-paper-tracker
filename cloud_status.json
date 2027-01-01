@@ -1,9 +1,9 @@
 {
-  "updated_utc": "2027-01-01T00:57:17.065827+00:00",
+  "updated_utc": "2027-01-01T19:04:13.388002+00:00",
   "pick3_source": {
     "ok": false,
     "attempts": 3,
-    "message": "    if not records:raise ValueError('Fallback archive source did not parse') |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ | ValueError: Fallback archive source did not parse"
+    "message": "  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py\", line 1360, in do_open |     raise URLError(err) | urllib.error.URLError: <urlopen error timed out>"
   },
   "pick3_supporting": {
     "three_pick_review.py": {
@@ -38,8 +38,8 @@
     }
   },
   "pick4_source": {
-    "ok": true,
-    "attempts": 1,
-    "message": "updated"
+    "ok": false,
+    "attempts": 3,
+    "message": "    return io.open(self, mode, buffering, encoding, errors, newline) |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ | FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/sc-lottery-paper-tracker/sc-lottery-paper-tracker/pick4/study/sources/history/archive_2026.html'"
   }
 }
