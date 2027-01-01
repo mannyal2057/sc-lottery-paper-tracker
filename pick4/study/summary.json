@@ -1,19 +1,19 @@
 {
   "version": "SC-PICK4-CHALLENGER-V1",
   "status": "LOCKED_PROSPECTIVE",
-  "updated_utc": "2026-12-31T19:02:57.451311+00:00",
+  "updated_utc": "2027-01-01T00:58:02.400041+00:00",
   "protocol_sha256": "03edf63ce06a8edf342f4c73391f3d0cf3e6263f178650c9ebd9c6e961d988f8",
   "totals": {
-    "scored_draws": 124,
+    "scored_draws": 125,
     "straight_hits": 0,
     "random_straight_hits": 0,
     "box_hits": 3,
     "random_box_hits": 0,
-    "straight_net_usd": -372,
-    "random_straight_net_usd": -372,
-    "box_net_usd": 228,
-    "random_box_net_usd": -372,
-    "mean_model_log_loss": 9.209582383180857,
+    "straight_net_usd": -375,
+    "random_straight_net_usd": -375,
+    "box_net_usd": 225,
+    "random_box_net_usd": -375,
+    "mean_model_log_loss": 9.20988374674912,
     "mean_uniform_log_loss": 9.210340371976184
   },
   "checkpoint": {
@@ -7087,7 +7087,30 @@
           "gross_prize_usd": 200
         }
       ],
-      "result": null
+      "result": {
+        "date": "2026-12-31",
+        "draw_type": "Night",
+        "actual": "4930",
+        "scored_utc": "2027-01-01T00:58:01.769063+00:00",
+        "forecast_sha256": "95980e433f97d2728c710d8e384291d8aba45868e074c82601e887c5b9241de0",
+        "official_snapshot": "sources/official_813d4ea018597c6d1503.html",
+        "official_snapshot_sha256": "ccb23c8bab40b0096eb28caa1feb8785788e167a8ad37ea739b7c7f7bb38beb3",
+        "straight_hit": false,
+        "random_straight_hit": false,
+        "box_hit": false,
+        "random_box_hit": false,
+        "model_log_loss": 9.247252829213918,
+        "uniform_log_loss": 9.210340371976184,
+        "straight_gross_usd": 0,
+        "straight_net_usd": -3,
+        "random_straight_net_usd": -3,
+        "box_gross_usd": 0,
+        "box_net_usd": -3,
+        "random_box_gross_usd": 0,
+        "random_box_net_usd": -3,
+        "best_position_matches": 0,
+        "best_digit_overlap": 3
+      }
     },
     {
       "date": "2027-01-01",
@@ -7115,6 +7138,37 @@
           "digits": "1378",
           "ways": 24,
           "probability": 0.002461345871480002,
+          "gross_prize_usd": 200
+        }
+      ],
+      "result": null
+    },
+    {
+      "date": "2027-01-01",
+      "draw_type": "Night",
+      "registered_utc": "2027-01-01T00:58:01.884606+00:00",
+      "straight_picks": [
+        "3196",
+        "7493",
+        "3823"
+      ],
+      "box_picks": [
+        {
+          "digits": "0458",
+          "ways": 24,
+          "probability": 0.002453226852840317,
+          "gross_prize_usd": 200
+        },
+        {
+          "digits": "2368",
+          "ways": 24,
+          "probability": 0.0024511211008977503,
+          "gross_prize_usd": 200
+        },
+        {
+          "digits": "0459",
+          "ways": 24,
+          "probability": 0.002447822852832849,
           "gross_prize_usd": 200
         }
       ],

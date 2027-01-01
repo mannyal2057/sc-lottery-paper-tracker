@@ -1,9 +1,9 @@
 {
-  "updated_utc": "2026-12-31T19:02:23.549401+00:00",
+  "updated_utc": "2027-01-01T00:57:17.065827+00:00",
   "pick3_source": {
-    "ok": true,
-    "attempts": 1,
-    "message": "updated"
+    "ok": false,
+    "attempts": 3,
+    "message": "    if not records:raise ValueError('Fallback archive source did not parse') |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ | ValueError: Fallback archive source did not parse"
   },
   "pick3_supporting": {
     "three_pick_review.py": {
